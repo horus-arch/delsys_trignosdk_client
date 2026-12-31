@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>delsys_trignosdk_client</name>
+  <version>0.0.1</version>
+  <description>
+    C++ library for the Delsys Trigno sensors, through the Trigno SDK: raw EMG, inertial data with the
+    orientation, and the adapters, over the network from the Trigno Control Utility. It does not need ROS.
+  </description>
+  <maintainer email="diogo.roseira.sil@gmail.com">DRSCODEX</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>cmake</buildtool_depend>
+  <build_depend>asio</build_depend>
+  <test_depend>gtest</test_depend>
+
+  <export>
+    <build_type>cmake</build_type>
+  </export>
+</package>
